@@ -15,8 +15,6 @@ dependencies:
         source: private_hub_rh_certified
 
 additional_build_steps:
-  prepend_base:
-    - echo "Hello world"
   prepend_galaxy:
     - ARG ANSIBLE_GALAXY_SERVER_PRIVATE_HUB_VALIDATED_TOKEN
     - ARG ANSIBLE_GALAXY_SERVER_PRIVATE_HUB_PUBLISHED_TOKEN
